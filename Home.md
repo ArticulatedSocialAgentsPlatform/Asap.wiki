@@ -21,8 +21,6 @@ S. Kopp, H. van Welbergen, R. Yaghoubzadeh and H. Buschmeier, *An architecture f
 General:
 
 -   [HmiBuild]: The build system jointly developed by HMI and SOA
--   [SoaScript]: The package/build tool of AG SOA
--   [Ipaaca]: Middleware that implements David Schlangen's Incremental Unit architecture in a distributed fashion (over different computers and programming languages)
 -   [ContinuousIntegration]: Continuous integration and daily builds
 
 Behavior Realization:
@@ -42,8 +40,11 @@ Computer Animation and Rendering:
 -   [HmiAnimation]: the animationframework used (by default) in [AsapRealizer]
 -   [OgreRenderEnvironment]: the Ogre render environment
 
-  [Sociable Agents group]: http://www.techfak.uni-bielefeld.de/ags/soa/
-  [Human Media Interaction group]: http://hmi.ewi.utwente.nl/
+Internal Components:
+
+-   [SoaScript]: The package/build tool of AG SOA
+-   [Ipaaca]: Middleware that implements David Schlangen's Incremental Unit architecture in a distributed fashion (over different computers and programming languages)
+
   [Image(asap\_arch.png, align=center)]: Image(asap_arch.png,_align=center) "wikilink"
   [HmiBuild]: BuildSystem "wikilink"
   [SoaScript]: SoaScript "wikilink"
