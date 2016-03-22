@@ -20,12 +20,12 @@ S. Kopp, H. van Welbergen, R. Yaghoubzadeh and H. Buschmeier, *An architecture f
 
 General:
 
--   [HmiBuild]: The build system jointly developed by HMI and SOA
+-   [HmiBuild](https://github.com/ArticulatedSocialAgentsPlatform/hmibuild): The build system jointly developed by HMI and SOA
 -   [ContinuousIntegration]: Continuous integration and daily builds
 
 Behavior Realization:
 
--   [AsapRealizer]: A BML Realizer (=behavior generator) for incremental, fluent, multimodal interaction with a virtual human or robot.
+-   [AsapRealizer](https://github.com/ArticulatedSocialAgentsPlatform/AsapRealizer): A BML Realizer (=behavior generator) for incremental, fluent, multimodal interaction with a virtual human or robot.
 -   [BMLRealizerTester]: A generic testing framework for BML realizers, developed jointly with [USC/ICT], [DFKI] and [AI].
 -   [OpenBMLParser]: A flexible and extendable implementation for a Java [BML 1.0] parser/analyzer.
 
