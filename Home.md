@@ -17,12 +17,12 @@ S. Kopp, H. van Welbergen, R. Yaghoubzadeh and H. Buschmeier, *An architecture f
     </iframe>
 
 ### Installation
-- [Recommended System Setup]
-- [QuickStart]
+- [Recommended System Setup](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/System-Setup)
+- [QuickStart](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/QuickStart)
 
 ### General
-- [Project Structure]
-- [Build Structure]
+- [Project Structure](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Project-Structure)
+- [Build Structure](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Build-Structure)
 
 ### Making your own project
 
