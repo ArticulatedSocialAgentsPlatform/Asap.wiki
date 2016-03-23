@@ -1,9 +1,11 @@
 Asap is jointly developed on Ubuntu and Mac. We recommend using these operating systems. Most Asap components are OS-neutral and also function on other Linux distributions and on Windows.
 
 ### Ubuntu Setup
-- Install Java 8 (_you are free to use Oracle java as well_)
+- Install Java 8
 
     `sudo apt-get install openjdk-8-jdk`
+
+  - if openjdk is not available, download and install the jdk from [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 
 - Install ant > 1.8
 
