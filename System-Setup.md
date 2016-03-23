@@ -23,4 +23,4 @@ Asap is jointly developed on Ubuntu and Mac. We recommend using these operating 
     
     4. Click `OK`. No restart is required.
 - Install apache ant ([Download](http://ant.apache.org/)) > 1.8.2
-  - Add the ant bin directory on your Path variable
+  - Add the ant bin directory to your Path variable
