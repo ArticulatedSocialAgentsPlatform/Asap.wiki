@@ -5,11 +5,11 @@ The Articulated Social Agents Platform (Asap) provides a collection of software 
 
 [Image(asap\_arch.png, align=center)]
 
-### Citing the Articulated Social Agents Platform:
+**Citing the Articulated Social Agents Platform:**
 
 S. Kopp, H. van Welbergen, R. Yaghoubzadeh and H. Buschmeier, *An architecture for fluid real-time conversational agents: integrating incremental output generation and input processing* (2013), in: Journal on Multimodal User Interfaces
 
-### Example Interactions and Applications
+**Example Interactions and Applications**
 
     #html
     <iframe width="480" height="360"
