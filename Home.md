@@ -16,7 +16,16 @@ S. Kopp, H. van Welbergen, R. Yaghoubzadeh and H. Buschmeier, *An architecture f
     src="http://www.youtube.com/embed/2ySVuE_Lwl4">
     </iframe>
 
-### Provided components
+### Installation
+- [Recommended System Setup]
+- [QuickStart]
+
+### General
+- [Project Structure]
+- [Build Structure]
+
+### Making your own project
+
 
 General:
 
