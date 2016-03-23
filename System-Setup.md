@@ -5,7 +5,9 @@ Asap is jointly developed on Ubuntu and Mac. We recommend using these operating 
 
     `sudo apt-get install openjdk-8-jdk`
 
-  - if openjdk is not available, download and install the jdk from [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+  - if openjdk is not available on your machine:
+    - Download the JDK from [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+    - Install it as mentioned [here](https://wiki.ubuntuusers.de/Java/Installation/Oracle_Java/Java_8/)
 
 - Install ant > 1.8
 
