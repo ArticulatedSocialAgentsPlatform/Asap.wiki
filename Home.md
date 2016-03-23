@@ -1,3 +1,6 @@
+The Articulated Social Agents Platform
+-------------------------------------------------------------
+
 The Articulated Social Agents Platform (Asap) provides a collection of software modules for social robots and virtual humans jointly developed by the [Social Cognitive Systems group](https://www.techfak.uni-bielefeld.de/ags/soa/) in Bielefeld and the [Human Media Interaction group](http://hmi.ewi.utwente.nl/) in Twente. In addition to a collection of tools, we also provide the means (through middleware, architecture concepts and shared build and deployment strategies) to compose virtual human or robot applications in which the tools are embedded. Asap embeds the SAIBA architecture for behavior realization (left side of the figure) and enhances it with two essential features for fast and fluent virtual human behavior: a close bi-directional coordination between input processing and output generation, and incremental processing of both input and output.
 
 [Image(asap\_arch.png, align=center)]
