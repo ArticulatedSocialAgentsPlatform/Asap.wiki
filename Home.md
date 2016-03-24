@@ -23,6 +23,9 @@ S. Kopp, H. van Welbergen, R. Yaghoubzadeh and H. Buschmeier, *An architecture f
 - [Supported BML](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML)
 
 ### Making your own project
+- [Connecting with Asap](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Connecting-with-Asap)
+- [Building your project](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Building-your-project)
+- [Modify the virtual human environment](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Modify-Virtual-Human)
 
 ### Extensions
 - [OpenBMLParser](https://github.com/saiba/OpenBMLParser/wiki): A flexible and extendable implementation for a Java [BML 1.0](http://www.mindmakers.org/projects/bml-1-0/wiki/Wiki) parser/analyzer.
