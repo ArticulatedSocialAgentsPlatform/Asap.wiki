@@ -11,10 +11,7 @@ S. Kopp, H. van Welbergen, R. Yaghoubzadeh and H. Buschmeier, *An architecture f
 
 **Example Interactions and Applications**
 
-    #html
-    <iframe width="480" height="360"
-    src="http://www.youtube.com/embed/2ySVuE_Lwl4">
-    </iframe>
+[![Interaction Video Link](http://www.youtube.com/embed/2ySVuE_Lwl4)](http://www.youtube.com/embed/2ySVuE_Lwl4)
 
 ### Installation
 - [Recommended System Setup](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/System-Setup)
@@ -27,6 +24,8 @@ S. Kopp, H. van Welbergen, R. Yaghoubzadeh and H. Buschmeier, *An architecture f
 
 ### Making your own project
 
+### Extensions
+- [OpenBMLParser](https://github.com/saiba/OpenBMLParser/wiki): A flexible and extendable implementation for a Java [BML 1.0](http://www.mindmakers.org/projects/bml-1-0/wiki/Wiki) parser/analyzer.
 
 General:
 
@@ -36,12 +35,12 @@ General:
 Behavior Realization:
 
 -   [AsapRealizer](https://github.com/ArticulatedSocialAgentsPlatform/AsapRealizer): A BML Realizer (=behavior generator) for incremental, fluent, multimodal interaction with a virtual human or robot.
--   [BMLRealizerTester]: A generic testing framework for BML realizers, developed jointly with [USC/ICT], [DFKI] and [AI].
--   [OpenBMLParser]: A flexible and extendable implementation for a Java [BML 1.0] parser/analyzer.
+-   [BMLRealizerTester](http://sourceforge.net/projects/realizertester/): A generic testing framework for BML realizers, developed jointly with [USC/ICT](http://ict.usc.edu/), [DFKI](http://www.dfki.de/) and [AI](http://aiweb.techfak.uni-bielefeld.de/).
+-   
 
 Behavior Planning:
 
--   [Flipper]: A simple but powerful library for specifying dialogue rules for dialogue systems, that uses XML-templates to describe the preconditions, effects and BML behaviors of these rules.
+-   [Flipper](http://sourceforge.net/p/hmiflipper/): A simple but powerful library for specifying dialogue rules for dialogue systems, that uses XML-templates to describe the preconditions, effects and BML behaviors of these rules.
 
 Computer Animation and Rendering:
 
@@ -55,20 +54,4 @@ Internal Components:
 -   [SoaScript]: The package/build tool of AG SOA
 -   [Ipaaca]: Middleware that implements David Schlangen's Incremental Unit architecture in a distributed fashion (over different computers and programming languages)
 
-  [Image(asap\_arch.png, align=center)]: Image(asap_arch.png,_align=center) "wikilink"
-  [HmiBuild]: BuildSystem "wikilink"
-  [SoaScript]: SoaScript "wikilink"
-  [Ipaaca]: Ipaaca "wikilink"
-  [ContinuousIntegration]: ContinuousIntegration "wikilink"
-  [AsapRealizer]: AsapRealizer "wikilink"
-  [BMLRealizerTester]: http://sourceforge.net/projects/realizertester/
-  [USC/ICT]: http://ict.usc.edu/
-  [DFKI]: http://www.dfki.de/
-  [AI]: http://aiweb.techfak.uni-bielefeld.de/
-  [OpenBMLParser]: https://github.com/saiba/OpenBMLParser/wiki
-  [BML 1.0]: http://www.mindmakers.org/projects/bml-1-0/wiki/Wiki
-  [Flipper]: http://sourceforge.net/p/hmiflipper/
-  [HmiRenderEnviroment]: HmiRenderEnviroment "wikilink"
-  [HmiPhysics]: HmiPhysics "wikilink"
-  [HmiAnimation]: HmiAnimation "wikilink"
-  [OgreRenderEnvironment]: OgreRenderEnvironment "wikilink"
+  
