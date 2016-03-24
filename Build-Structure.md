@@ -1,4 +1,5 @@
 ### Directory Layout
+
 ```
 projectname/build.xml              (ant build file)
 projectname/build.properties       (build properties)
@@ -31,9 +32,20 @@ To use the build system provided by the hmibuild project with your own project, 
   <project name="AsapExamples"  default="run">
     <import file="../../hmibuild/build.xml" />
   </project>
+  ```
 
 2. Setting up a `build.properties`
  
-  The `build.properties` file specifies several build and run options for the project.
+  The `build.properties` file specifies several build and run options for the project. The rebuild list is shortened to visualize its usage. For the whole list look at the build.properties in the AsapExamples repository. 
 
+  ```
+  language=java
+  publish.resolver=asap.repository
+  resolve.status=beta
+ 
+  junit.include= **/*Test.class
+  junit.exclude= **/Abstract*.class
+  run.jvmargs= -Dlogback.configurationFile=LogbackConfigs/warnlogstdout.xml
+
+  rebuild.list=AsapRealizer/BMLAdapters/AsapRealizerPort/java, AsapRealizer/AsapBML
   ```
