@@ -21,7 +21,7 @@ projectname/test/resource          (test specific data)
 ```
 
 ### Setting up build files
-To use the build system provided by the hmibuild project with your own project, you will need to set up a `build.xml`, `build.properties` and `ivy.xml` file. _The following file examples are out of the AsapExamples repositoy._
+To use the build system provided by the hmibuild project with your own project, you will need to set up a `build.xml`, `build.properties` and `ivy.xml` file. _The following file examples are excerpts out of the AsapExamples repository. _
 
 1. Setting up a `build.xml`
 
@@ -36,7 +36,7 @@ To use the build system provided by the hmibuild project with your own project, 
 
 2. Setting up a `build.properties`
  
-  The `build.properties` file specifies several build and run options for the project. The rebuild list is shortened to visualize its usage. For the whole list look at the build.properties in the AsapExamples repository. 
+  The `build.properties` file specifies several build and run options for the project. The rebuild list is shortened to visualize its usage. 
 
   ```
   language=java
@@ -49,3 +49,30 @@ To use the build system provided by the hmibuild project with your own project, 
 
   rebuild.list=AsapRealizer/BMLAdapters/AsapRealizerPort/java, AsapRealizer/AsapBML
   ```
+
+  A list of all available variables for the `build.properties` file can be found [here](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Creating-Build-Properties)
+
+3. Setting up an `ivy.xml` file:
+ 
+  This file specifies all library dependencies for your project. This again is only an excerpt.
+
+  ```
+<ivy-module version="2.0">
+  <info organisation="AsapExamples" module="AsapExamples"/>
+  <configurations>
+    <include file="${ivy.settings.dir}/configurations.xml"/>
+  </configurations>
+  <dependencies>
+    <dependency org="HMI"    name="HmiEnvironmentBase"   rev="latest.${resolve.status}"/>    
+    <dependency org="Asap"   name="AsapRealizer"         rev="latest.${resolve.status}"/>
+    <dependency org="slf4j"  name="slf4j-api"            rev="latest.release"/>        
+  </dependencies>
+</ivy-module>
+  ```
+
+  * `rev="latest.release"` means: _resolve the latest version of this external library_
+  * `rev="latest.${resolve.status}"` means: _resolve the latest version of this library of `${resolve.status}`. This is set in the build.properties file with the valid values beta (daily release) and release (stable version)._
+
+  A full list of available external libraries and Hmi libraries can be found [here](http://hmirepo.ewi.utwente.nl/).
+  
+  Asap's library names and jars can be found [here](http://asap-project.ewi.utwente.nl/repo/).
