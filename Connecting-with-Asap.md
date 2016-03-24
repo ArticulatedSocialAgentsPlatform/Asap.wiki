@@ -9,5 +9,11 @@ AsapVirtualHuman vh = ee.loadVirtualHuman("humanoid", "", spec, "AsapRealizer de
 RealizerPort rp = vh.getRealizerPort();
 ```
 
+To send BML via the Realizer Port you only have to call `performBML`. For a detailed definition of the BML structure have a look at the corresponding wiki site of [BML]():
+
+```
+rp.performBML("your BML string");
+```
+
 ### References
 [1] Reidsma, Dennis and Welbergen, Herwin van, _Elckerlyc in practice on the integration of a BML Realizer in real applications_ (2011), in: Intelligent Technologies for Interactive Entertainment
