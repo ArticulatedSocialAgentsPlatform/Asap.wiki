@@ -1,8 +1,7 @@
 Coming Soon ... 
 
-
-
-| BML Behavior/functionality   | Support | Implementation                                                                                                       |----------------------------|------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|BML Behavior/functionality  | Support							  |Implementation	
+|----------------------------|------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | <locomotion>               | Not implemented                                            | -                                                                                                                                                                    |
 | <posture>                  | Not implemented                                            | -                                                                                                                                                                    |
 | <postureShift>             | Implemented                                                | physical controller, static pose, or custom pose setup                                                                                                               |
@@ -19,5 +18,4 @@ Coming Soon ...
 | <gazeShift>                | Not implemented                                            | -                                                                                                                                                                    |
 | <wait>                     | Implemented.                                               | Wait is implemented as a simple no-op behavior.                                                                                                                      |
 | <constraint>               | <synchronize> is implemented, <before> and <after> are not |                                                                                                                                                                      |
-| <required>                 | Not implemented         
-
+| <required>                 | Not implemented     					  |																					 |
