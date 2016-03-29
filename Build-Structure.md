@@ -79,34 +79,7 @@ To use the build system provided by the hmibuild project with your own project, 
 
 ### Using ant and build.properties file
 
-Use the following commands in the root directory of your project.
-
-- **Running and compiling against released versions**
-  - default:
-
-    ```
-    ant resolve     # collects all dependent released and external libraries and adds them into the lib directory
-    ant main        # set the class that is to be run
-    ant run         # compiles and runs the project
-    ```
-  - selecting a main class without running ant main
-    
-    ```
-    ant run -Drun.main.class="package.MainClass"
-    ```
-  - Using runtime parameters. `runtimeparams` is a space seperated list of runtime arguments that are passed to your pJava program.
-    
-    ```
-    ant runt -Drun.argline="runtimeparams"
-    ```
-    
-
-- **Testing**
-
-  ```
-  ant junit         # compiles and runs the test cases
-  ant junitreport   # compiles and runs the test cases and generates a html report in the `test/report` directory
-  ```
+_Use the following commands in the root directory of your project._
 
 - **Resolving dependencies**
   
@@ -124,12 +97,68 @@ Use the following commands in the root directory of your project.
 
   Be aware that `ant resolve` will empty the lib directory, so it is recommended to use lib.local to store local libraries instead. Local resources are, by convention, stored in a projects resource directory.
 
+- **Running and compiling against released versions**
+  - default:
+
+    ```
+    ant resolve     # collects all dependent libraries
+    ant main        # set the class that is to be run
+    ant run         # compiles and runs the project
+    ```
+  - selecting a main class without running ant main
+    
+    ```
+    ant run -Drun.main.class="package.MainClass"
+    ```
+  - Using runtime parameters. `runtimeparams` is a space seperated list of runtime arguments that are passed to your Java program.
+    
+    ```
+    ant runt -Drun.argline="runtimeparams"
+    ```
+    
+
+- **Testing**
+  - compiling and running test cases
+
+    ```
+    ant junit 
+    ant junitreport   # generates a html report in the `test/report` directory
+    ```
+
 - **Finding project dependencies**
-
-  ```
-  ant ivyreport
-  ```
-
-  will create a html file in the build directory that lists all dependencies of the project.
-
   
+  ```
+  ant ivyreport 
+  ```
+
+  creates a html file in the build directory that lists all dependencies of the project.
+
+- **Using a local repository**
+  
+  By default the HMI, Asap and external libraries are checked out from the https server and it is strongly advised that you resolve them from there. However, if you (temporarily, e.g. at a conference) don't have an internet connection, you can set up the build system to check out from s local directory. As an example, our local repository is stored at `D:/AsapRepo` that will be set up as follows:
+
+  1. Copy the needed repository to your directory of choice.
+
+  2. Add the following lines to your `hmi.build.properties` file in your home directory. If none exists, create one there.
+  
+    ```
+    hmi.repository.filesystem.root=D:/AsapRepo
+    repository.mode=filesystem
+    ```
+
+- **Running and compiling against source code**
+  
+  It is possible, but not recommended, to run and compile your project against the source code of other projects. Therefore define the projects source dependencies using the `rebuild.list` parameter in the `build.properties` of your project, e.g.:
+  
+  ```
+  rebuild.list=AsapRealizer/AsapBML, AsapRealizer/Engines/Animation/AnimationEngine 
+  ```
+
+  Now build your project as follows:
+  
+  ```
+  ant resolveAll   # get all dependencies
+  ant compileList  # compile dependent modules
+  ant main         # select main class
+  ant run          # compile and run project
+  ```
