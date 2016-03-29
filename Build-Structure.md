@@ -1,7 +1,7 @@
 ## Content
-- [Directory Layout](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Build-Structure#directory-layout)
-- [Setting up build files](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Build-Structure#setting-up-build-files)
-- [Using ant and build.properties file](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Build-Structure#using-ant-and-buildproperties-file)
+- [Directory Layout](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Build-Structure#directory-layout-)
+- [Setting up build files](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Build-Structure#setting-up-build-files-)
+- [Using ant and build.properties file](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Build-Structure#using-ant-and-buildproperties-file-)
 
 ---
 
