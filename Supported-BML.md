@@ -1,7 +1,7 @@
 
 
 | BML Behavior/functionality | Support | Implementation |	
-|---|---|---|
+|---|:---:|---|
 | &lt;locomotion&gt; | Not implemented | - |
 | &lt;posture&gt; | Not implemented | - |
 | &lt;postureShift&gt; | Implemented | physical controller, static pose, or custom pose  |
