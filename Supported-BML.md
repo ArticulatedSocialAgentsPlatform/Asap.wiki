@@ -18,4 +18,4 @@ Coming Soon ...
 | &lt;gazeShift&gt;                | Not implemented                                            | -                                                                                                                                                                    |
 | &lt;wait&gt;                     | Implemented.                                               | Wait is implemented as a simple no-op behavior.                                                                                                                      |
 | &lt;constraint&gt;               | &lt;synchronize&gt; is implemented, &lt;before&gt; and &lt;after&gt; are not |                                                                                                                                                                      |
-| &lt;required&gt;'                 | Not implemented     					  |																					 |
+| &lt;required&gt;                 | Not implemented     					  |																					 |
