@@ -2,25 +2,6 @@ Coming Soon ...
 
 
 
-
-Try pandoc!
-
-pandoc --from mediawiki --to markdown_github
-
-  from
-
-to
-
-Behavior Specification
-----------------------
-
-[AsapRealizer] uses the Behavior Markup Language (BML) for the specification and synchronization of multi-modal behavior. We widened the interpretation of BML's synchronization mechanism to allow the specification of synchronization to time predictions by an 'anticipator' and add the specification of physical controllers, procedural animation, transition animations as BML behaviors. These extensions are documented in our [BMLA specification].
-
-Core BML support
-----------------
-
-Currently no BML Realizer, including [AsapRealizer], fully supports the core (=minimal) BML 1.0 specification. We are working towards supporting the [bml 1.0 standard]. Here we list our progress.
-
 | BML Behavior/functionality 
  ==========================  | Support                                                    
                               =======                                                     | Implementation                                                                                                                                                       
@@ -42,9 +23,5 @@ Currently no BML Realizer, including [AsapRealizer], fully supports the core (=m
 | <gazeShift>                | Not implemented                                            | -                                                                                                                                                                    |
 | <wait>                     | Implemented.                                               | Wait is implemented as a simple no-op behavior.                                                                                                                      |
 | <constraint>               | <synchronize> is implemented, <before> and <after> are not |                                                                                                                                                                      |
-| <required>                 | Not implemented                                            | -                                                                                                                                                                    |
+| <required>                 | Not implemented         
 
-  [AsapRealizer]: AsapRealizer "wikilink"
-  [BMLA specification]: BMLA "wikilink"
-  [bml 1.0 standard]: http://www.mindmakers.org/projects/bml-1-0
-  [MaryTTS]: http://mary.dfki.de/
