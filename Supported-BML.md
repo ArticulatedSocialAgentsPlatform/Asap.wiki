@@ -3,7 +3,7 @@ AsapRealizer uses the Behavior Markup Language (BML) for the specification and s
 ## Content
 
 - [Core BML Support](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#core-bml-support-)
-- [BML Asap](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#asap-bml-)
+- [BML Asap](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#bml-asap-)
 
 --
 
