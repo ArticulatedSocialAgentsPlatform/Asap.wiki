@@ -28,7 +28,7 @@ projectname/test/resource          (test specific data)
 ```
 
 ### Setting up build files [^](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Build-Structure#content)
-To use the build system provided by the hmibuild project with your own project, you will need to set up a `build.xml`, `build.properties` and `ivy.xml` file. _The following file examples are excerpts out of the AsapExamples repository. _
+To use the build system provided by the hmibuild project with your own project, you will need to set up a `build.xml`, `build.properties` and `ivy.xml` file. _The following file examples are excerpts out of the AsapExamples repository._
 
 1. Setting up a `build.xml`
 
