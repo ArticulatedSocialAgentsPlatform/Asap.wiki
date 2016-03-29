@@ -76,3 +76,60 @@ To use the build system provided by the hmibuild project with your own project, 
   A full list of available external libraries and Hmi libraries can be found [here](http://hmirepo.ewi.utwente.nl/).
   
   Asap's library names and jars can be found [here](http://asap-project.ewi.utwente.nl/repo/).
+
+### Using ant and build.properties file
+
+Use the following commands in the root directory of your project.
+
+- **Running and compiling against released versions**
+  - default:
+
+    ```
+    ant resolve     # collects all dependent released and external libraries and adds them into the lib directory
+    ant main        # set the class that is to be run
+    ant run         # compiles and runs the project
+    ```
+  - selecting a main class without running ant main
+    
+    ```
+    ant run -Drun.main.class="package.MainClass"
+    ```
+  - Using runtime parameters. `runtimeparams` is a space seperated list of runtime arguments that are passed to your pJava program.
+    
+    ```
+    ant runt -Drun.argline="runtimeparams"
+    ```
+    
+
+- **Testing**
+
+  ```
+  ant junit         # compiles and runs the test cases
+  ant junitreport   # compiles and runs the test cases and generates a html report in the `test/report` directory
+  ```
+
+- **Resolving dependencies**
+  
+  Dependencies are resolved from
+  - the local.lib directory of a project
+  - the local repository directory of a project (can be set up in its repository directory)
+  - the repositories in [http://asap-project.org/repo/] and [http://hmirepo.ewi.utwente.nl/]
+
+  by using one of the following commands:
+
+  ```
+  ant resolve <lib_name>    # resolves the named library
+  ant resolveAll            # resolves all known dependent libraries
+  ```
+
+  Be aware that `ant resolve` will empty the lib directory, so it is recommended to use lib.local to store local libraries instead. Local resources are, by convention, stored in a projects resource directory.
+
+- **Finding project dependencies**
+
+  ```
+  ant ivyreport
+  ```
+
+  will create a html file in the build directory that lists all dependencies of the project.
+
+  
