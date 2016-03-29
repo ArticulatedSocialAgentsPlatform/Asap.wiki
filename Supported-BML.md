@@ -1,4 +1,14 @@
+AsapRealizer uses the Behavior Markup Language (BML) for the specification and synchronization of multi-modal behavior. 
+
+## Content
+
+- [Core BML Support]()
+
+---
+
 ### Core BML Support
+
+Currently no BML Realizer, including AsapRealizer, fully supports the core [BML 1.0](http://www.mindmakers.org/projects/bml-1-0/wiki) specification, but we are working towards a fully support.
 
 | BML Behavior/functionality | Support | Implementation |	
 |---|:---:|---|
@@ -7,7 +17,7 @@
 | &lt;postureShift&gt; | Implemented | physical controller, static pose, or custom pose  |
 | &lt;gesture&gt; | Implemented | Can make use of procedural animation or mocap. |
 | &lt;pointing&gt; | Implemented | Custom pointing controller. |
-| &lt;speech&gt; | Fully supported | Speech can be generated through any Microsoft Speech API compliant TTS system, through [MaryTTS] or using a custom system that renders the speech as scrolling text. |
+| &lt;speech&gt; | Fully supported | Speech can be generated through any Microsoft Speech API compliant TTS system, through [MaryTTS](http://mary.dfki.de/) or using a custom system that renders the speech as scrolling text. |
 | &lt;head&gt; | Implemented | procedural animation or mocap |
 | &lt;headDirectionShift&gt; | Not implemented  | - |
 | &lt;face&gt; | Not implemented | - |
