@@ -2,7 +2,7 @@ Coming Soon ...
 
 |BML Behavior/functionality  | Support							  |Implementation	
 |----------------------------|------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| &gt;locomotion&lt;               | Not implemented                                            | -                                                                                                                                                                    |
+| &lt;locomotion&gt;               | Not implemented                                            | -                                                                                                                                                                    |
 | &lt;posture&gt;                  | Not implemented                                            | -                                                                                                                                                                    |
 | &lt;postureShift&gt;             | Implemented                                                | physical controller, static pose, or custom pose setup                                                                                                               |
 | &lt;gesture&gt;                  | Implemented                                                | Can make use of procedural animation or mocap.                                                                                                                       |
