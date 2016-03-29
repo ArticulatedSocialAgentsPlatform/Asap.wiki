@@ -5,7 +5,7 @@
 
 ---
 
-### Directory Layout
+### Directory Layout [^](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Build-Structure#content)
 
 ```
 projectname/build.xml              (ant build file)
@@ -27,7 +27,7 @@ projectname/test/lib               (directory of resolved jars (auto filled, do 
 projectname/test/resource          (test specific data)
 ```
 
-### Setting up build files
+### Setting up build files [^](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Build-Structure#content)
 To use the build system provided by the hmibuild project with your own project, you will need to set up a `build.xml`, `build.properties` and `ivy.xml` file. _The following file examples are excerpts out of the AsapExamples repository. _
 
 1. Setting up a `build.xml`
@@ -84,7 +84,7 @@ To use the build system provided by the hmibuild project with your own project, 
   
   Asap's library names and jars can be found [here](http://asap-project.ewi.utwente.nl/repo/).
 
-### Using ant and build.properties file
+### Using ant and build.properties file [^](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Build-Structure#content)
 
 _Use the following commands in the root directory of your project._
 
