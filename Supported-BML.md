@@ -2,11 +2,12 @@ AsapRealizer uses the Behavior Markup Language (BML) for the specification and s
 
 ## Content
 
-- [Core BML Support]()
+- [Core BML Support](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#core-bml-support-)
+- [BML Asap](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#asap-bml-)
 
 --
 
-### Core BML Support
+### Core BML Support [^](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#content)
 
 Currently no BML Realizer, including AsapRealizer, fully supports the core [BML 1.0](http://www.mindmakers.org/projects/bml-1-0/wiki) specification, but we are working towards a fully support.
 
@@ -30,7 +31,7 @@ Currently no BML Realizer, including AsapRealizer, fully supports the core [BML 
 | &lt;constraint&gt;| &lt;synchronize&gt; is implemented, &lt;before&gt; and &lt;after&gt; are not |  |
 | &lt;required&gt; | Not implemented | - |
 
-### BML Asap
+### BML Asap [^](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#content)
 
 With the BMLA extension, short for BML Asap, a behavior realizer is able to incrementally construct ongoing behavior plans and enables on the fly behavior adaption and interruption. 
 
@@ -46,7 +47,9 @@ The namespace for BMLA is `http://www.asap-project.org/bmla`.
   |:---:|:---:|
   |start| time of activation |
 
-  ```&lt;bmla:activate xmlns:bmla="http://www.asap-project.org/bmla" id="a1" target="bml1"/&gt;```
+  ```
+  <bmla:activate xmlns:bmla="http://www.asap-project.org/bmla" id="a1" target="bml1"/>
+  ```
 
 - **&lt;bmla:interrupt&gt;** - interrupts a BML block
 
@@ -62,7 +65,9 @@ The namespace for BMLA is `http://www.asap-project.org/bmla`.
 
   - **default:**
 
-    ```&lt;bmla:interrupt xmlns:bmla="http://www.asap-project.org/bmla" id="i1" target="bml1" start="shake1:stroke" exclude="speech1,gesture1"/&gt;```
+    ```
+    <bmla:interrupt xmlns:bmla="http://www.asap-project.org/bmla" id="i1" target="bml1" start="shake1:stroke" exclude="speech1,gesture1"/>
+    ```
 
     _Interrupts all behaviors in block bml1, except of bml1:speech and bml1:gesture1_
 
@@ -71,33 +76,36 @@ The namespace for BMLA is `http://www.asap-project.org/bmla`.
     This shortened interruption removes a selected set of BML blocks from the multimodal behavior plan before scheduling the content of the BML block it is in, e.g.:
 
     ```
-    &lt;bml id="bmlNew" xmlns:bmla="http://www.asap-project.org/bmla" bmla:interrupt="bml1,bml2,...,bmln"&gt;
+    <bml id="bmlNew" xmlns:bmla="http://www.asap-project.org/bmla" 
+      bmla:interrupt="bml1,bml2,...,bmln">
     bmlNew content
-    &lt;bml/&gt;
+    </bml>
     ```
     This is short for:
     
     1. Send a BML block to the realizer that interrupts bml1, ..., bmln:
       ```
-      &lt;bml id="bmlInterrupt" xmlns:bmla="http://www.asap-project.org/bmla"&gt;
-      &lt;bmla:interrupt id="interrupt1" target="bml1"&gt
-      &lt;bmla:interrupt id="interrupt2" target="bml2"&gt
+      <bml id="bmlInterrupt" xmlns:bmla="http://www.asap-project.org/bmla">
+      <bmla:interrupt id="interrupt1" target="bml1"/>
+      <bmla:interrupt id="interrupt2" target="bml2"/>
       ...
-      &lt;bmla:interrupt id="interruptn" target="bmln"&gt
-      &lt;bml/&gt;
+      <bmla:interrupt id="interruptn" target="bmln"/>
+      </bml>
       ```
   
     2. Wait for block end feedback of bmlInterrupt (to make sure all selected bml blocks are removed from the multimodal behavior plan).
   
     3. Send new BML block:
       ```
-      &lt;bml id="bmlNew"&gt;
+      <bml id="bmlNew">
       bmlNew content
-      &lt;bml/&gt;
+      </bml>
       ```
 
 - **&lt;bmla:parametervaluechange&gt;** - modifies parameters of an ongoing BML block
   
+  It sets the parameter value on the target behavior according to the trajectory, in such a way that the targetValue is reached at the end of the behavior. The parameter should remain at this value after it is finished (unless a new parametervaluechange behavior overwrites it).
+
   |Attribute|Type|Use|Description|
   |:---:|:---:|:---:|:---:|
   |target|string|required|ID of the target block to be interrupted|
@@ -107,3 +115,20 @@ The namespace for BMLA is `http://www.asap-project.org/bmla`.
   |:---:|:---:|
   |start| time of change |
   |end| end of change|
+
+  As an example, change the volume of `bml1:speech1` within one time interval:
+ 
+  ```
+  <bmla:parametervaluechange xmlns:bmla="http://www.asap-project.org/bmla" id="p1" target="bml1:speech1" 
+     paramId="volume" start="bml1:speech1:sync1" end="bml1:speech1:sync1+1">
+  <bmla:trajectory type="linear" targetValue="90"/>
+  </bmla:parametervaluechange>
+  ```
+
+  The parametervaluechange behavior contains a trajectory element that specifies the trajectory and value of the paramenter being changed.
+
+  |Attribute|Type|Use|Description|
+  |:---:|:---:|:---:|:---:|
+  |targetValue|float|required|target value of the parameter|
+  |type|string|required|type of the trajectory (e.g. linear, instant)|
+  |initialValue|flaot|start value of the parameter (default: current parameter value)|
