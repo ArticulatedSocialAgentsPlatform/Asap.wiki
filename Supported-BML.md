@@ -4,11 +4,11 @@ AsapRealizer uses the Behavior Markup Language (BML) for the specification and s
 
 - [Core BML Support](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#core-bml-support-)
 - [BML Asap](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#bml-asap-)
-  - [Behavior elements](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#behavior-elements)
+  - [Behavior elements](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#behavior-elements-)
     - [`<bmla:activate>`](#activate_bev) - activates a preplanned BML block
     - [`<bmla:interrupt>`](#interrupt_bev) - interrupts a specified BML block
     - [`<bmla:parametervaluechange>`](#parachange_bev) - modifies parameters of a BML block
-  - [Attributes for BML](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#bmla-attributes-for-bml)
+  - [Attributes for BML](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#attributes-for-bml-)
     - [`bmla:preplan`](#preplan_attr) - preplans a specified BML block
     - [`bmla:onStart`](#onStart_attr) - activates a preplanned BML block
     - [`bmla:interrupt`](#interrupt_attr) - interrupts a set of BML blocks
@@ -47,7 +47,7 @@ With the BMLA extension, short for BML Asap, a behavior realizer is able to incr
 
 The namespace for BMLA is `http://www.asap-project.org/bmla`.
 
-### Behavior elements
+### Behavior elements [^](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#content)
 
 - **<a name="activate_bev"></a>&lt;bmla:activate&gt;** - activates a preplanned block
 
@@ -116,7 +116,7 @@ The namespace for BMLA is `http://www.asap-project.org/bmla`.
     |type|string|required|type of the trajectory (e.g. linear, instant)|
     |initialValue|flaot|start value of the parameter (default: current parameter value)|
 
-### Attributes for BML
+### Attributes for BML [^](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#content)
 
 - **<a name="preplan_attr"></a>`bmla:preplan`**
 
