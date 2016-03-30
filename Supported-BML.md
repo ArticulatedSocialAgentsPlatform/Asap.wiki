@@ -4,7 +4,7 @@ AsapRealizer uses the Behavior Markup Language (BML) for the specification and s
 
 - [Core BML Support](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#core-bml-support-)
 - [BML Asap](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#bml-asap-)
-  - [Behavior elements](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#bmla-behavior-elements)
+  - [Behavior elements](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#behavior-elements)
     - [`<bmla:activate>`](#activate_bev) - activates a preplanned BML block
     - [`<bmla:interrupt>`](#interrupt_bev) - interrupts a specified BML block
     - [`<bmla:parametervaluechange>`](#parachange_bev) - modifies parameters of a BML block
