@@ -107,14 +107,14 @@ The namespace for BMLA is `http://www.asap-project.org/bmla`.
   ```
 
   **&lt;bmla:trajectory&gt;**
+  
+    The parametervaluechange behavior contains a trajectory element that specifies the trajectory and value of the paramenter being changed.
 
-      The parametervaluechange behavior contains a trajectory element that specifies the trajectory and value of the paramenter being changed.
-
-      |Attribute|Type|Use|Description|
-      |:---:|:---:|:---:|:---:|
-      |targetValue|float|required|target value of the parameter|
-      |type|string|required|type of the trajectory (e.g. linear, instant)|
-      |initialValue|flaot|start value of the parameter (default: current parameter value)|
+    |Attribute|Type|Use|Description|
+    |:---:|:---:|:---:|:---:|
+    |targetValue|float|required|target value of the parameter|
+    |type|string|required|type of the trajectory (e.g. linear, instant)|
+    |initialValue|flaot|start value of the parameter (default: current parameter value)|
 
 ### Attributes for BML [^](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#content)
 
