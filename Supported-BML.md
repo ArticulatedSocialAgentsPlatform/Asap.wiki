@@ -4,6 +4,11 @@ AsapRealizer uses the Behavior Markup Language (BML) for the specification and s
 
 - [Core BML Support](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#core-bml-support-)
 - [BML Asap](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#bml-asap-)
+  - Behavior elements
+    - [`<bmla:activate>`](#activate_bev) - activates preplanned BML blocks
+    - `<bmla:interrupt>` - interrupts a specified BML block
+    - `<bmla:parametervaluechange>` - modifies parameters of a BML block
+  - Attributes for BML
 
 ---
 
@@ -39,9 +44,9 @@ With the BMLA extension, short for BML Asap, a behavior realizer is able to incr
 
 The namespace for BMLA is `http://www.asap-project.org/bmla`.
 
-### BMLA behavior elements
+### Behavior elements
 
-- **&lt;bmla:activate&gt;** - activates a preplanned block
+- **<a name="activate_bev"></a>&lt;bmla:activate&gt;** - activates a preplanned block
 
   _See bmla:preplan for information about preplanning a BML block._
 
@@ -57,7 +62,7 @@ The namespace for BMLA is `http://www.asap-project.org/bmla`.
   <bmla:activate xmlns:bmla="http://www.asap-project.org/bmla" id="a1" target="bml1"/>
   ```
 
-- **&lt;bmla:interrupt&gt;** - interrupts a BML block
+- **<a name="interrupt_bev"></a>&lt;bmla:interrupt&gt;** - interrupts a BML block
 
   |Attribute|Type|Use|Description|
   |:---:|:---:|:---:|:---:|
@@ -75,7 +80,7 @@ The namespace for BMLA is `http://www.asap-project.org/bmla`.
 
   _Interrupts all behaviors in block bml1, except of bml1:speech and bml1:gesture1_  
 
-- **&lt;bmla:parametervaluechange&gt;** - modifies parameters of an ongoing BML block
+- **<a name="parachange_bev"></a>&lt;bmla:parametervaluechange&gt;** - modifies parameters of an ongoing BML block
   
   It sets the parameter value on the target behavior according to the trajectory, in such a way that the targetValue is reached at the end of the behavior. The parameter should remain at this value after it is finished (unless a new parametervaluechange behavior overwrites it).
 
@@ -98,17 +103,19 @@ The namespace for BMLA is `http://www.asap-project.org/bmla`.
   </bmla:parametervaluechange>
   ```
 
-  The parametervaluechange behavior contains a trajectory element that specifies the trajectory and value of the paramenter being changed.
+  - **&lt;bmla:trajectory&gt;**
 
-  |Attribute|Type|Use|Description|
-  |:---:|:---:|:---:|:---:|
-  |targetValue|float|required|target value of the parameter|
-  |type|string|required|type of the trajectory (e.g. linear, instant)|
-  |initialValue|flaot|start value of the parameter (default: current parameter value)|
+    The parametervaluechange behavior contains a trajectory element that specifies the trajectory and value of the paramenter being changed.
 
-### BMLA attributes for BML
+    |Attribute|Type|Use|Description|
+    |:---:|:---:|:---:|:---:|
+    |targetValue|float|required|target value of the parameter|
+    |type|string|required|type of the trajectory (e.g. linear, instant)|
+    |initialValue|flaot|start value of the parameter (default: current parameter value)|
 
-- `bmla:preplan`
+### Attributes for BML
+
+- **<a name="preplan_attr"></a>`bmla:preplan`**
 
   Scheduling a BML block typically takes a non-negligible amount of time, especially if the timing of speech is to be obtained through a speech synthesis software. This is problematic for developing highly responsive virtual humans. Therefore BMLA provides a preplanning mechanism to construct a behavior plan that can be activated later on. Preplanned BML blocks need to be activated manually, using the BMLA activate behavior. The preplanned BML block is activated as soon as the activate behavior starts.
 
@@ -118,7 +125,7 @@ The namespace for BMLA is `http://www.asap-project.org/bmla`.
   </bml>
   ```
 
-- `bmla:onStart`
+- **<a name="onStart_attr"></a>`bmla:onStart`**
 
   The `onStart` attribute can be used as an attribute of a BML block as a short form of the `<bmla:activate>`. Whenever a BML block that contains the `onStart` attribute is started, the selected BML blocks will be activated.
 
@@ -140,7 +147,7 @@ The namespace for BMLA is `http://www.asap-project.org/bmla`.
   </bml> 
   ```
 
-- `bmla:interrupt`
+- **<a name="interrupt_attr"></a>`bmla:interrupt`**
 
   This shortened interruption removes a selected set of BML blocks from the multimodal behavior plan before scheduling the content of the BML block it is in, e.g.:
 
