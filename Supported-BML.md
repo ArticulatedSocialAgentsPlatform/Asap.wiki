@@ -183,7 +183,7 @@ The namespace for BMLA is `http://www.asap-project.org/bmla`.
       bmlNew content
     </bml>
     ```
-- **<a name="#chunking_attr"></a>Chunking**
+- **<a name="chunking_attr"></a>Chunking**
   
   Chunking allows co-articulation between BML blocks. If a block is chunked after another one, it starts as soon as all behaviors in the previous block are either finished or in their relaxation phase. This allows the new behaviors to fluently connect to the previous block. Additional blocks can be chunked before a not-yet-started BML block. Event simultaneous usage is allowed to insert a BML block between other blocks.
 
@@ -203,7 +203,7 @@ The namespace for BMLA is `http://www.asap-project.org/bmla`.
     </bml>
     ```
 
-- **<a name="#app_prep_attr"></a> Appending and Prepending**
+- **<a name="app_prep_attr"></a> Appending and Prepending**
   
   A BML block can be added directly after or before another BML block. The difference to chunking is the connection between the blocks. If a block is appended to a previous one, it waits until the previous block is finished and back in the restpose before it starts. If appended before another block, the following block will wait for the appended block to be finished.
 
