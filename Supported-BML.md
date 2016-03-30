@@ -102,19 +102,19 @@ The namespace for BMLA is `http://www.asap-project.org/bmla`.
   ```
   <bmla:parametervaluechange xmlns:bmla="http://www.asap-project.org/bmla" id="p1" target="bml1:speech1" 
      paramId="volume" start="bml1:speech1:sync1" end="bml1:speech1:sync1+1">
-  <bmla:trajectory type="linear" targetValue="90"/>
+    <bmla:trajectory type="linear" targetValue="90"/>
   </bmla:parametervaluechange>
   ```
 
-  - **&lt;bmla:trajectory&gt;**
+  **&lt;bmla:trajectory&gt;**
 
-    The parametervaluechange behavior contains a trajectory element that specifies the trajectory and value of the paramenter being changed.
+      The parametervaluechange behavior contains a trajectory element that specifies the trajectory and value of the paramenter being changed.
 
-    |Attribute|Type|Use|Description|
-    |:---:|:---:|:---:|:---:|
-    |targetValue|float|required|target value of the parameter|
-    |type|string|required|type of the trajectory (e.g. linear, instant)|
-    |initialValue|flaot|start value of the parameter (default: current parameter value)|
+      |Attribute|Type|Use|Description|
+      |:---:|:---:|:---:|:---:|
+      |targetValue|float|required|target value of the parameter|
+      |type|string|required|type of the trajectory (e.g. linear, instant)|
+      |initialValue|flaot|start value of the parameter (default: current parameter value)|
 
 ### Attributes for BML [^](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#content)
 
@@ -177,7 +177,7 @@ The namespace for BMLA is `http://www.asap-project.org/bmla`.
   3. Send new BML block:
     ```
     <bml id="bmlNew">
-    bmlNew content
+      bmlNew content
     </bml>
     ```
-
+- **<a name="#chunking_attr"></a>`bmla:chunkAfter`**
