@@ -5,9 +5,9 @@ AsapRealizer uses the Behavior Markup Language (BML) for the specification and s
 - [Core BML Support](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#core-bml-support-)
 - [BML Asap](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#bml-asap-)
 
---
+---
 
-### Core BML Support [^](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#content)
+## Core BML Support [^](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#content)
 
 Currently no BML Realizer, including AsapRealizer, fully supports the core [BML 1.0](http://www.mindmakers.org/projects/bml-1-0/wiki) specification, but we are working towards a fully support.
 
@@ -31,13 +31,19 @@ Currently no BML Realizer, including AsapRealizer, fully supports the core [BML 
 | &lt;constraint&gt;| &lt;synchronize&gt; is implemented, &lt;before&gt; and &lt;after&gt; are not |  |
 | &lt;required&gt; | Not implemented | - |
 
-### BML Asap [^](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#content)
+---
+
+## BML Asap [^](https://github.com/ArticulatedSocialAgentsPlatform/Asap/wiki/Supported-BML#content)
 
 With the BMLA extension, short for BML Asap, a behavior realizer is able to incrementally construct ongoing behavior plans and enables on the fly behavior adaption and interruption. 
 
 The namespace for BMLA is `http://www.asap-project.org/bmla`.
 
+### BMLA behavior elements
+
 - **&lt;bmla:activate&gt;** - activates a preplanned block
+
+  _See bmla:preplan for information about preplanning a BML block._
 
   |Attribute|Type|Use|Description|
   |:---:|:---:|:---:|:---:|
@@ -63,44 +69,11 @@ The namespace for BMLA is `http://www.asap-project.org/bmla`.
   |:---:|:---:|
   |start| time of interruption |
 
-  - **default:**
+  ```
+  <bmla:interrupt xmlns:bmla="http://www.asap-project.org/bmla" id="i1" target="bml1" start="shake1:stroke" exclude="speech1,gesture1"/>
+  ```
 
-    ```
-    <bmla:interrupt xmlns:bmla="http://www.asap-project.org/bmla" id="i1" target="bml1" start="shake1:stroke" exclude="speech1,gesture1"/>
-    ```
-
-    _Interrupts all behaviors in block bml1, except of bml1:speech and bml1:gesture1_
-
-  - **shortened interruption:**
-    
-    This shortened interruption removes a selected set of BML blocks from the multimodal behavior plan before scheduling the content of the BML block it is in, e.g.:
-
-    ```
-    <bml id="bmlNew" xmlns:bmla="http://www.asap-project.org/bmla" 
-      bmla:interrupt="bml1,bml2,...,bmln">
-    bmlNew content
-    </bml>
-    ```
-    This is short for:
-    
-    1. Send a BML block to the realizer that interrupts bml1, ..., bmln:
-      ```
-      <bml id="bmlInterrupt" xmlns:bmla="http://www.asap-project.org/bmla">
-      <bmla:interrupt id="interrupt1" target="bml1"/>
-      <bmla:interrupt id="interrupt2" target="bml2"/>
-      ...
-      <bmla:interrupt id="interruptn" target="bmln"/>
-      </bml>
-      ```
-  
-    2. Wait for block end feedback of bmlInterrupt (to make sure all selected bml blocks are removed from the multimodal behavior plan).
-  
-    3. Send new BML block:
-      ```
-      <bml id="bmlNew">
-      bmlNew content
-      </bml>
-      ```
+  _Interrupts all behaviors in block bml1, except of bml1:speech and bml1:gesture1_  
 
 - **&lt;bmla:parametervaluechange&gt;** - modifies parameters of an ongoing BML block
   
@@ -132,3 +105,69 @@ The namespace for BMLA is `http://www.asap-project.org/bmla`.
   |targetValue|float|required|target value of the parameter|
   |type|string|required|type of the trajectory (e.g. linear, instant)|
   |initialValue|flaot|start value of the parameter (default: current parameter value)|
+
+### BMLA attributes for BML
+
+- `bmla:preplan`
+
+  Scheduling a BML block typically takes a non-negligible amount of time, especially if the timing of speech is to be obtained through a speech synthesis software. This is problematic for developing highly responsive virtual humans. Therefore BMLA provides a preplanning mechanism to construct a behavior plan that can be activated later on. Preplanned BML blocks need to be activated manually, using the BMLA activate behavior. The preplanned BML block is activated as soon as the activate behavior starts.
+
+  ```
+  <bml id="bml1" xmlns:bmla="http://www.asap-project.org/bmla" bmla:preplan="true">
+    ... 
+  </bml>
+  ```
+
+- `bmla:onStart`
+
+  The `onStart` attribute can be used as an attribute of a BML block as a short form of the `<bmla:activate>`. Whenever a BML block that contains the `onStart` attribute is started, the selected BML blocks will be activated.
+
+  ```
+  <bml id="bmlNew" bmla:onStart="bml1,bml2,..,bmln">
+    bmlNew content
+  </bml>
+  ```
+
+  This is short for:
+ 
+  ```
+  <bml xmlns:bmla="http://www.asap-project.org/bmla" id="bmlActivate">
+    <bmla:activate id="activate1" target="bml1"/>
+    <bmla:activate id="activate2" target="bml2"/>
+    ...
+    <bmla:activate id="activaten" target="bmln"/>
+    bmlNew content
+  </bml> 
+  ```
+
+- `bmla:interrupt`
+
+  This shortened interruption removes a selected set of BML blocks from the multimodal behavior plan before scheduling the content of the BML block it is in, e.g.:
+
+  ```
+  <bml id="bmlNew" xmlns:bmla="http://www.asap-project.org/bmla" 
+      bmla:interrupt="bml1,bml2,...,bmln">
+    bmlNew content
+  </bml>
+  ```
+  This is short for:
+    
+  1. Send a BML block to the realizer that interrupts bml1, ..., bmln:
+    ```
+    <bml id="bmlInterrupt" xmlns:bmla="http://www.asap-project.org/bmla">
+      <bmla:interrupt id="interrupt1" target="bml1"/>
+      <bmla:interrupt id="interrupt2" target="bml2"/>
+      ...
+      <bmla:interrupt id="interruptn" target="bmln"/>
+    </bml>
+    ```
+  
+  2. Wait for block end feedback of bmlInterrupt (to make sure all selected bml blocks are removed from the multimodal behavior plan).
+  
+  3. Send new BML block:
+    ```
+    <bml id="bmlNew">
+    bmlNew content
+    </bml>
+    ```
+
