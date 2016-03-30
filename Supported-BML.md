@@ -12,6 +12,12 @@ AsapRealizer uses the Behavior Markup Language (BML) for the specification and s
     - [`bmla:preplan`](#preplan_attr) - preplans a specified BML block
     - [`bmla:onStart`](#onStart_attr) - activates a preplanned BML block
     - [`bmla:interrupt`](#interrupt_attr) - interrupts a set of BML blocks
+    - [Chunking](#chunking_attr) - chunks a BML block before or after another one
+      - `bmla:chunkAfter`
+      - `bmla:chunkBefore`
+    - [Appending and Prepending](#app_prep_attr) - adds a BML block before or after another one
+      - `bmla:appendAfter`
+      - `bmla:prependBefore`
 
 ---
 
