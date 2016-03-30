@@ -106,7 +106,7 @@ The namespace for BMLA is `http://www.asap-project.org/bmla`.
   </bmla:parametervaluechange>
   ```
 
-  *&lt;bmla:trajectory&gt; - specifies the trajectory and value of the paramenter being changed.*
+  _**&lt;bmla:trajectory&gt;** - specifies the trajectory and value of the paramenter being changed._
 
   |*Attribute*|*Type*|*Use*|*Description*|
   |:---:|:---:|:---:|:---:|
