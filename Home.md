@@ -33,7 +33,7 @@ S. Kopp, H. van Welbergen, R. Yaghoubzadeh and H. Buschmeier, *An architecture f
 General:
 
 -   [HmiBuild](https://github.com/ArticulatedSocialAgentsPlatform/hmibuild): The build system jointly developed by HMI and SOA
--   [ContinuousIntegration]: Continuous integration and daily builds
+-   [[ContinuousIntegration]]: Continuous integration and daily builds
 
 Behavior Realization:
 
@@ -47,14 +47,14 @@ Behavior Planning:
 
 Computer Animation and Rendering:
 
--   [HmiRenderEnviroment]: A Java-based render and animation environment
--   [HmiPhysics]: The Java-based physical simulation framework, aimed at skeleton animation for virtual humans
--   [HmiAnimation]: the animationframework used (by default) in [AsapRealizer]
--   [OgreRenderEnvironment]: the Ogre render environment
+-   [[HmiRenderEnviroment]]: A Java-based render and animation environment
+-   [[HmiPhysics]]: The Java-based physical simulation framework, aimed at skeleton animation for virtual humans
+-   [[HmiAnimation]]: the animationframework used (by default) in [AsapRealizer]
+-   [[OgreRenderEnvironment]]: the Ogre render environment
 
 Internal Components:
 
--   [SoaScript]: The package/build tool of AG SOA
--   [Ipaaca]: Middleware that implements David Schlangen's Incremental Unit architecture in a distributed fashion (over different computers and programming languages)
+-   [[SoaScript]]: The package/build tool of AG SOA
+-   [[Ipaaca]]: Middleware that implements David Schlangen's Incremental Unit architecture in a distributed fashion (over different computers and programming languages)
 
   
